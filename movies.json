@@ -1,0 +1,57 @@
+[
+    {
+        "title": "In the Name of the Father",
+        "release_date": 1993,
+        "rating": 8.1
+    },
+    {
+        "title": "The Shawshank Redemption",
+        "release_date": 1994,
+        "rating": 9.3
+    },
+    {
+        "title": "Titanic",
+        "release_date": 1997,
+        "rating": 7.9
+    },
+    {
+        "title": "The Godfather",
+        "release_date": 1972,
+        "rating": 9.2
+    },
+    {
+        "title": "Schindler's List",
+        "release_date": 1993,
+        "rating": 8.9
+    },
+    {
+        "title": "Forrest Gump",
+        "release_date": 1994,
+        "rating": 8.8
+    },
+    {
+        "title": "Pulp Fiction",
+        "release_date": 1994,
+        "rating": 8.9
+    },
+    {
+        "title": "fdjkbfd",
+        "release_date": 1899,
+        "rating": 3.0
+    },
+    {
+        "title": "zuvuz",
+        "rating": 7.0,
+        "release_date": 1999
+    },
+    {
+        "title": "aaaaa",
+        "rating": 4.0,
+        "release_date": 1999
+    },
+    {
+        "title": "vvvvvvv",
+        "rating": 4.0,
+        "release_date": 2000
+    }
+]
